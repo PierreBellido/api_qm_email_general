@@ -1,0 +1,6 @@
+@Api_QuiclMetrics_R_HostAddress = http://localhost:5283
+
+GET {{Api_QuiclMetrics_R_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

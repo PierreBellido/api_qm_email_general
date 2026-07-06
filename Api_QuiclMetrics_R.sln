@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Api_QuickMetrics_eMail", "Api_QuickMetrics_eMail.csproj", "{92951F03-8AC8-4AA2-B58A-B5401357EE4E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{92951F03-8AC8-4AA2-B58A-B5401357EE4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92951F03-8AC8-4AA2-B58A-B5401357EE4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92951F03-8AC8-4AA2-B58A-B5401357EE4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92951F03-8AC8-4AA2-B58A-B5401357EE4E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F530E372-051F-47E2-998A-7129D52B7DA1}
+	EndGlobalSection
+EndGlobal
